@@ -1,0 +1,53 @@
+{
+  "merchandise": {
+    "raw": 10459,
+    "unique": 10141,
+    "latest_creation": "2025-07-04",
+    "strict": {
+      "format": "All strict matches",
+      "total": 7726,
+      "active": 3772,
+      "sold": 3868,
+      "trading": 86,
+      "created_in_window": 2839,
+      "active_created_in_window": 2022,
+      "active_single_tag": null,
+      "active_known_seller": 3461,
+      "sellers": 598,
+      "top_ten_listings": 1754,
+      "p25_jpy": 999.0,
+      "median_jpy": 1560.0,
+      "p75_jpy": 2500.0
+    },
+    "untagged": 3541,
+    "multi_tagged": 182,
+    "puzzle_mentions_any_title": 0
+  },
+  "puzzles": {
+    "raw": 11784,
+    "unique": 11771,
+    "latest_creation": "2025-07-04",
+    "tagged": {
+      "format": "Puzzle titles",
+      "total": 11039,
+      "active": 9348,
+      "sold": 1307,
+      "trading": 384,
+      "created_in_window": 6409,
+      "active_created_in_window": 5152,
+      "active_single_tag": null,
+      "active_known_seller": 9205,
+      "sellers": 6393,
+      "top_ten_listings": 448,
+      "p25_jpy": 1250.0,
+      "median_jpy": 2199.0,
+      "p75_jpy": 3850.0
+    },
+    "game_mentions_any_title": 0,
+    "game_and_puzzle": 0
+  },
+  "creation_window": [
+    "2025-03-30",
+    "2025-06-28"
+  ]
+}

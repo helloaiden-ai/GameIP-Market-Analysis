@@ -1,0 +1,16 @@
+private/
+raw/
+*.xlsx
+*.xls
+*.parquet
+*.sqlite*
+*.log
+*.env
+.env*
+*.pem
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db

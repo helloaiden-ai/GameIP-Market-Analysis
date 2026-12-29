@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love and Deepspace · A merchandise decision for Japan</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top"><span class="star" aria-hidden="true">✦</span> Love and Deepspace</a>
+<div><a href="#interest">Interest</a><a href="#supply">Supply</a><a href="#pilot">Pilot</a></div></nav></header>
+<main id="top">
+<div class="hero"><div class="wrap headline">
+<div><div class="eyebrow">JAPAN &nbsp; / &nbsp; MERCHANDISE RESEARCH</div>
+<h1>Should we test a<br>Sylus puzzle?</h1>
+<p>Caleb and Sylus drew the same average search interest over 13 weeks. Only Sylus had a dedicated marketplace sample. Refresh both searches before testing a small batch.</p>
+<a href="#pilot" class="jump">Explore the pilot costs &nbsp; ↘</a></div>
+<svg viewBox="0 0 370 280" class="illustration" aria-hidden="true">
+<g fill="none" stroke="#7186ac" opacity=".55"><ellipse cx="187" cy="142" rx="178" ry="81" transform="rotate(-28 187 142)"/><circle cx="187" cy="142" r="127" stroke-dasharray="3 7"/><path d="M37 139H339M186 4V274" stroke-dasharray="2 7"/></g>
+<g transform="rotate(-11 176 135)">
+<path fill="#899fff" d="M70 49H178V98C146 78 146 141 178 121V167H135C155 134 90 134 110 167H70Z"/>
+<path fill="#f3a185" d="M185 54H293V172H249C269 205 205 205 225 172H185V126C153 146 153 83 185 103Z"/>
+<path fill="#d8e4fe" d="M70 174H110C90 141 155 141 135 174H178V244H70Z"/>
+<path fill="#476994" d="M185 179H225C205 212 269 212 249 179H293V249H185Z"/>
+<g fill="#fff9ee"><path d="M110 66Q111 92 137 93Q111 94 110 120Q109 94 83 93Q109 92 110 66Z"/><circle cx="265" cy="83" r="5"/></g>
+<g fill="none" stroke="#223757" stroke-width="2.2"><path d="M90 218L111 196L133 207L161 185"/><circle cx="111" cy="196" r="3" fill="#223757"/></g>
+</g><circle cx="33" cy="204" r="5" fill="#ffc8a7"/><circle cx="333" cy="70" r="4" fill="#c4d2ff"/>
+</svg>
+</div></div>
+<div class="wrap">
+<noscript>Enable JavaScript for the controls or see the static results in README.md.</noscript>
+<section id="interest">
+<div class="eyebrow">01 &nbsp; / &nbsp; CHARACTER INTEREST</div>
+<h2>Who should make the shortlist?</h2>
+<p class="intro">Compare five Japanese search terms on the same Google Trends scale. Change the window to see how a single spike can move the ranking.</p>
+<article>
+<div class="controls">
+<label>Period<select id="period" aria-label="Period"></select></label>
+<label>Lookback<select id="weeks" aria-label="Lookback in weeks"></select></label>
+<div id="span"></div></div>
+<div class="split">
+<div><h3>Average weekly index</h3><div id="ranking" aria-live="polite"></div></div>
+<div class="lines"><h3>Weekly indices for the top two</h3><div id="legend"></div>
+<div id="linechart"></div>
+<label class="week-control">Inspect a week<input type="range" min="0" max="12" value="12" id="cursor"></label>
+<div id="point" aria-live="polite"></div>
+</div></div>
+<p class="note" id="windowNote"></p>
+<details><summary>Compare medians, peaks and zero weeks</summary><div id="robust"></div>
+<p>Omit one week at a time and recount first places, including ties. Totals can exceed the number of weeks. A zero is retained as reported. It need not mean that nobody searched.</p></details>
+</article>
+<div class="context"><div><h3>Why keep two names?</h3>
+<p>In the aligned quarter each leader scored 190 index points over 13 weeks. Adding the week of 29 June and dropping the oldest week moves Sylus ahead. That extra week overlaps the marketplace reference date.</p></div>
+<div><h3>Why change the model?</h3><p>The old SVD score measured deviations from each character’s own history. It lost the differences in average level needed for product selection.</p></div></div>
+<details class="evidence"><summary>See the historical shortlist test</summary>
+<p>At 16 successive cutoffs, pick two characters using only past rows. Count a hit when one pick leads the next four weeks on average. The four- and eight-week rules each scored one more hit than the quarterly rule. Caleb or Sylus led 15 of the 16 periods.</p>
+<div id="replay"></div><p>These are retrospective checks on one export. They cannot establish who would buy merchandise.</p></details>
+</section>
+<section id="supply">
+<div class="eyebrow">02 &nbsp; / &nbsp; MERCARI JAPAN</div>
+<h2>What could shoppers find?</h2>
+<p class="intro">The July 2025 sample includes 7,726 distinct listings whose titles name both the game and Sylus. None matched the puzzle terms. The separate puzzle search also returned no game matches.</p>
+<article>
+<div class="controls">
+<label>Count listings<select id="measure"><option value="active">Active at collection</option><option value="total">All observed statuses</option><option value="created_in_window">Created in the aligned quarter</option><option value="active_created_in_window">Created in quarter and active</option><option value="active_single_tag">Active with one format tag</option></select></label>
+<div id="base"></div></div>
+<div class="split supply">
+<div><h3>Listings by title keyword</h3><div id="formats" aria-live="polite"></div></div>
+<div><h3>Asking prices for active listings</h3><div id="prices"></div>
+<p class="small">Price quartiles always use the full active sample. Bundles can raise the asking price. A dash means no observed price.</p></div></div>
+<p id="supplyNote" class="note"></p>
+<details><summary>See the sample and exclusions</summary><div id="flow"></div>
+<p>After deduplication, 3,541 of the strict Sylus matches had none of the six format tags and 182 had more than one. The second sample used a category filter and a different sort order. Neither sample is a complete inventory.</p></details>
+</article>
+<div class="context"><div><h3>A missing title is a research question</h3>
+<p>Products may use different wording, be bundled, appear on other platforms or attract little demand. A zero count cannot distinguish among these explanations.</p></div>
+<div><h3>What about Caleb?</h3>
+<p>Caleb led the 13 weeks through the March 2026 export. Refresh both characters’ listings with matched searches before spending. The July snapshot cannot establish a current shortage for either.</p></div></div>
+</section>
+<section id="pilot">
+<div class="eyebrow">03 &nbsp; / &nbsp; PRODUCT TEST</div>
+<h2>What would make a pilot viable?</h2>
+<p class="intro">Compare a compact Sylus desk puzzle with an acrylic stand using the same artwork, price and traffic source. Secure permission and supplier quotes first. The figures below are adjustable planning assumptions.</p>
+<article class="calculator">
+<div class="row"><h3>Puzzle unit economics</h3><button id="reset">Reset assumptions</button></div>
+<div class="calcgrid">
+<form id="inputs"><div id="fields"></div><p class="small">All costs in Japanese yen. The percentage is a combined allowance for variable fees and royalties. Include any acquisition or other incremental costs before committing.</p></form>
+<div class="result" aria-live="polite"><div class="eyebrow">MINIMUM RETAINED ORDERS</div>
+<div class="huge" id="target"></div><div id="reason"></div><div id="metrics"></div></div>
+</div>
+<details><summary>How the threshold works</summary>
+<p>Contribution per order equals price after percentage costs, less production, packing and fulfilment. Divide fixed costs by contribution and round up. The order threshold is the larger of that break-even count and the supplier minimum. Each retained order represents one unit.</p>
+<p>The proposed ¥2,200 price is close to the general puzzle median of ¥2,199 and a third above the stand median of ¥1,650. Try the stand price in the calculator. Under the same costs, the puzzle would need 429 retained orders. The calculator holds buyer behaviour outside the model.</p></details>
+</article>
+<ol class="steps">
+<li><strong>Refresh and screen</strong><p>Check new listings, alternate names, licensed channels and supplier terms. Stop if permissions, margin or fulfilment are unresolved.</p></li>
+<li><strong>Test one variable</strong><p>Randomly assign visitors to the puzzle or stand. Record paid orders after cancellations. Fix the sample size and refund window before starting.</p></li>
+<li><strong>Decide on the batch</strong><p>Advance only if orders clear the threshold and net contribution per visitor beats the control with adequate evidence. Otherwise pause or redesign.</p></li>
+</ol>
+</section>
+<footer>Japan · 117 weekly search observations per character · Two Mercari snapshots<br>Independent historical research. No manufacturer quotes, customer orders or pilot results are claimed.</footer>
+</div>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>{{SCRIPT}}</script>
+</body></html>
